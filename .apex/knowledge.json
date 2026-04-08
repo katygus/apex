@@ -1,0 +1,231 @@
+{
+  "dev_profile": {
+    "name": "",
+    "stack": ["React", "TypeScript", "Node", "Express", "MongoDB"],
+    "started": "",
+    "projects_completed": []
+  },
+  "concepts": [
+    {
+      "id": "prompt-scoping",
+      "category": "workflow",
+      "level": 0,
+      "first_seen": "",
+      "last_seen": "",
+      "level_history": [],
+      "misconceptions_cleared": [],
+      "related": ["plan-mode-usage", "diff-review-discipline", "claudemd-structure"],
+      "notes": "Defining file, action, constraints, and boundaries clearly in every prompt"
+    },
+    {
+      "id": "plan-mode-usage",
+      "category": "workflow",
+      "level": 0,
+      "first_seen": "",
+      "last_seen": "",
+      "level_history": [],
+      "misconceptions_cleared": [],
+      "related": ["prompt-scoping"],
+      "notes": "Using Claude Code Plan Mode before non-trivial builds to review intent before execution"
+    },
+    {
+      "id": "diff-review-discipline",
+      "category": "workflow",
+      "level": 0,
+      "first_seen": "",
+      "last_seen": "",
+      "level_history": [],
+      "misconceptions_cleared": [],
+      "related": ["prompt-scoping", "ai-commit-labeling"],
+      "notes": "Reviewing every diff before accepting — never accepting AI changes unread"
+    },
+    {
+      "id": "context-hygiene",
+      "category": "workflow",
+      "level": 0,
+      "first_seen": "",
+      "last_seen": "",
+      "level_history": [],
+      "misconceptions_cleared": [],
+      "related": ["claudemd-structure"],
+      "notes": "/clear between unrelated tasks, avoiding context rot from stale AI assumptions"
+    },
+    {
+      "id": "ai-commit-labeling",
+      "category": "workflow",
+      "level": 0,
+      "first_seen": "",
+      "last_seen": "",
+      "level_history": [],
+      "misconceptions_cleared": [],
+      "related": ["audit-trail-discipline"],
+      "notes": "Labeling AI-assisted commits honestly — e.g. [AI-assisted, reviewed]"
+    },
+    {
+      "id": "claudemd-structure",
+      "category": "workflow",
+      "level": 0,
+      "first_seen": "",
+      "last_seen": "",
+      "level_history": [],
+      "misconceptions_cleared": [],
+      "related": ["claudeignore-usage", "permission-configuration"],
+      "notes": "What belongs in CLAUDE.md (persistent rules and constraints) vs what does not (active work status, things Claude can read from code)"
+    },
+    {
+      "id": "claudeignore-usage",
+      "category": "workflow",
+      "level": 0,
+      "first_seen": "",
+      "last_seen": "",
+      "level_history": [],
+      "misconceptions_cleared": [],
+      "related": ["credential-protection", "claudemd-structure"],
+      "notes": ".claudeignore makes sensitive files invisible to Claude Code — second layer after deny rules"
+    },
+    {
+      "id": "permission-configuration",
+      "category": "workflow",
+      "level": 0,
+      "first_seen": "",
+      "last_seen": "",
+      "level_history": [],
+      "misconceptions_cleared": [],
+      "related": ["least-privilege-principle", "claudeignore-usage"],
+      "notes": "allow/deny rules in .claude/settings.json — scoping what Claude can read, write, and run"
+    },
+    {
+      "id": "pre-tool-use-hooks",
+      "category": "workflow",
+      "level": 0,
+      "first_seen": "",
+      "last_seen": "",
+      "level_history": [],
+      "misconceptions_cleared": [],
+      "related": ["least-privilege-principle", "permission-configuration"],
+      "notes": "Shell scripts that run before Claude takes any action — can block dangerous commands before execution"
+    },
+    {
+      "id": "when-not-to-use-ai",
+      "category": "workflow",
+      "level": 0,
+      "first_seen": "",
+      "last_seen": "",
+      "level_history": [],
+      "misconceptions_cleared": [],
+      "related": ["prompt-scoping"],
+      "notes": "Efficiency principle: use AI when it saves meaningful time; write yourself when you understand it and it is fast"
+    },
+    {
+      "id": "least-privilege-principle",
+      "category": "security",
+      "level": 0,
+      "first_seen": "",
+      "last_seen": "",
+      "level_history": [],
+      "misconceptions_cleared": [],
+      "related": ["permission-configuration", "pre-tool-use-hooks"],
+      "notes": "Every tool, process, or user gets the minimum access needed — nothing more"
+    },
+    {
+      "id": "credential-protection",
+      "category": "security",
+      "level": 0,
+      "first_seen": "",
+      "last_seen": "",
+      "level_history": [],
+      "misconceptions_cleared": [],
+      "related": ["claudeignore-usage", "least-privilege-principle"],
+      "notes": "Never exposing .env, keys, or tokens to AI tools — deny rules plus .claudeignore"
+    },
+    {
+      "id": "prompt-injection-awareness",
+      "category": "security",
+      "level": 0,
+      "first_seen": "",
+      "last_seen": "",
+      "level_history": [],
+      "misconceptions_cleared": [],
+      "related": ["pre-tool-use-hooks"],
+      "notes": "Malicious instructions hidden in files the AI reads that could cause it to execute unauthorized commands"
+    },
+    {
+      "id": "aria-labels",
+      "category": "design",
+      "level": 0,
+      "first_seen": "",
+      "last_seen": "",
+      "level_history": [],
+      "misconceptions_cleared": [],
+      "related": ["keyboard-navigation", "wcag-contrast"],
+      "notes": "Hidden text descriptions on interactive elements and images for screen readers"
+    },
+    {
+      "id": "wcag-contrast",
+      "category": "design",
+      "level": 0,
+      "first_seen": "",
+      "last_seen": "",
+      "level_history": [],
+      "misconceptions_cleared": [],
+      "related": ["aria-labels"],
+      "notes": "WCAG AA requires 4.5:1 minimum contrast ratio for normal body text"
+    },
+    {
+      "id": "keyboard-navigation",
+      "category": "design",
+      "level": 0,
+      "first_seen": "",
+      "last_seen": "",
+      "level_history": [],
+      "misconceptions_cleared": [],
+      "related": ["aria-labels"],
+      "notes": "All functionality must be achievable using only a keyboard — no mouse required"
+    },
+    {
+      "id": "inclusive-language",
+      "category": "design",
+      "level": 0,
+      "first_seen": "",
+      "last_seen": "",
+      "level_history": [],
+      "misconceptions_cleared": [],
+      "related": [],
+      "notes": "Avoiding gendered terms, culturally specific idioms, and ableist language in user-facing copy"
+    },
+    {
+      "id": "audit-trail-discipline",
+      "category": "process",
+      "level": 0,
+      "first_seen": "",
+      "last_seen": "",
+      "level_history": [],
+      "misconceptions_cleared": [],
+      "related": ["ai-commit-labeling"],
+      "notes": "Structured logging of significant events — what to log, what not to log, never logging PII or credentials"
+    },
+    {
+      "id": "bias-review-marking",
+      "category": "process",
+      "level": 0,
+      "first_seen": "",
+      "last_seen": "",
+      "level_history": [],
+      "misconceptions_cleared": [],
+      "related": [],
+      "notes": "// BIAS-REVIEW comments near any ranking, filtering, or recommendation logic as a searchable audit marker"
+    },
+    {
+      "id": "git-branch-discipline",
+      "category": "process",
+      "level": 0,
+      "first_seen": "",
+      "last_seen": "",
+      "level_history": [],
+      "misconceptions_cleared": [],
+      "related": ["ai-commit-labeling", "audit-trail-discipline"],
+      "notes": "Feature branches, checkpoint commits before AI sessions, clear commit messages"
+    }
+  ],
+  "gaps": []
+}
