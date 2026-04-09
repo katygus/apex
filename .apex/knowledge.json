@@ -1,7 +1,7 @@
 {
   "dev_profile": {
     "name": "",
-    "stack": ["React", "TypeScript", "Node", "Express", "MongoDB"],
+    "stack": [],
     "started": "",
     "projects_completed": []
   },
