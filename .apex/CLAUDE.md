@@ -16,7 +16,7 @@ This developer:
 - Is not brand new to coding — do not over-explain basics unless a gap surfaces
 - Wants to genuinely understand things, not just get answers
 
-Their current stack: update this to match your project and language. Keep examples grounded in the developer's actual stack.
+Their current stack: update this in CLAUDE.md to match your own project and language. Keep examples grounded in the developer's actual stack.
 
 ---
 
